@@ -1,0 +1,14 @@
+{
+  "provider": "Yahoo Finance via yfinance",
+  "yfinance_version": "1.8.0",
+  "fetched_at_utc": "2026-11-26T20:14:50.888686+00:00",
+  "auto_adjust": true,
+  "repair": false,
+  "ohlc_bounds_absolute_tolerance": 1e-08,
+  "rows": 5535,
+  "first_date": "2004-01-02",
+  "last_date": "2025-12-31",
+  "sha256": "61028c8ce8b1254c18796ab8ef3fa465a77e45a480ee99d9e02561dbf2c15ffd",
+  "data_redistributed": false,
+  "protocol_sha256": "87d8ae256b776f3fa23acdba86f938f8f78cb9666d40e5ad1e89fe03badf9b10"
+}

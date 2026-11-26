@@ -1,0 +1,485 @@
+{
+  "study": "SPY Supertrend: market exposure or timing?",
+  "protocol_sha256": "87d8ae256b776f3fa23acdba86f938f8f78cb9666d40e5ad1e89fe03badf9b10",
+  "data_sha256": "61028c8ce8b1254c18796ab8ef3fa465a77e45a480ee99d9e02561dbf2c15ffd",
+  "walk_forward_hist": [
+    {
+      "year": 2016,
+      "train_last_exit": "2015-12-31",
+      "test_first_entry": "2016-01-04",
+      "calibration": {
+        "risk_weight": 0.5228442889992286,
+        "exposure_weight": 0.6138005780346821,
+        "risk_ratio_unclipped": 0.5228442889992286
+      },
+      "metrics": {
+        "supertrend": {
+          "observations": 251,
+          "total_return": 0.07342188046123566,
+          "cagr": 0.07372492570044353,
+          "annual_volatility": 0.07989568322421453,
+          "sharpe_zero_cash": 0.9303422003958117,
+          "max_drawdown": -0.07069149081937232,
+          "average_exposure": 0.6533864541832669,
+          "entries": 4,
+          "arithmetic_fee_drag": 0.003983387888374823
+        },
+        "buy_hold": {
+          "observations": 251,
+          "total_return": 0.14382942614170124,
+          "cagr": 0.1444419798759904,
+          "annual_volatility": 0.1236826246256296,
+          "sharpe_zero_cash": 1.1528418526146074,
+          "max_drawdown": -0.09463731972861333,
+          "average_exposure": 1.0,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0010025751563194074
+        },
+        "hist_risk_matched": {
+          "observations": 251,
+          "total_return": 0.07465088445113355,
+          "cagr": 0.0749591772855911,
+          "annual_volatility": 0.06466668460032816,
+          "sharpe_zero_cash": 1.15017007255016,
+          "max_drawdown": -0.05010597182968923,
+          "average_exposure": 0.5228442889992286,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0006963598513247406
+        },
+        "hist_exposure_matched": {
+          "observations": 251,
+          "total_return": 0.08777305584885475,
+          "cagr": 0.08813772695555189,
+          "annual_volatility": 0.07591639009875659,
+          "sharpe_zero_cash": 1.1506794226483799,
+          "max_drawdown": -0.058683609126867764,
+          "average_exposure": 0.6138005780346821,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0007789813587139641
+        }
+      },
+      "attribution": {
+        "market_participation_arithmetic": 0.0934494618914487,
+        "timing_covariance_arithmetic": -0.01543070988018273,
+        "fee_drag_arithmetic": 0.003983387888374823,
+        "net_arithmetic_sum": 0.07403536412289113,
+        "pearson_signal_forward_return": -0.01661135742034689,
+        "interpretation": "Descriptive arithmetic identity, not causal alpha or compounded profit shares."
+      }
+    },
+    {
+      "year": 2017,
+      "train_last_exit": "2016-12-30",
+      "test_first_entry": "2017-01-03",
+      "calibration": {
+        "risk_weight": 0.527328242095455,
+        "exposure_weight": 0.616887417218543,
+        "risk_ratio_unclipped": 0.527328242095455
+      },
+      "metrics": {
+        "supertrend": {
+          "observations": 250,
+          "total_return": 0.13828206332049975,
+          "cagr": 0.13946211841294964,
+          "annual_volatility": 0.05450118186279773,
+          "sharpe_zero_cash": 2.4232985711595774,
+          "max_drawdown": -0.03614977596039126,
+          "average_exposure": 0.836,
+          "entries": 4,
+          "arithmetic_fee_drag": 0.004000283455523501
+        },
+        "buy_hold": {
+          "observations": 250,
+          "total_return": 0.21523699450066225,
+          "cagr": 0.2171336508398214,
+          "annual_volatility": 0.06184541974031152,
+          "sharpe_zero_cash": 3.2093566988852182,
+          "max_drawdown": -0.027638399368333233,
+          "average_exposure": 1.0,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0010022326758611921
+        },
+        "hist_risk_matched": {
+          "observations": 250,
+          "total_return": 0.10871049073542904,
+          "cagr": 0.1096261989498779,
+          "annual_volatility": 0.03261183808549129,
+          "sharpe_zero_cash": 3.2066542798172883,
+          "max_drawdown": -0.014616152219039336,
+          "average_exposure": 0.5273282420954551,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0006191157496260112
+        },
+        "hist_exposure_matched": {
+          "observations": 250,
+          "total_return": 0.12821360028438078,
+          "cagr": 0.12930294672330023,
+          "annual_volatility": 0.03815071203043902,
+          "sharpe_zero_cash": 3.20716630485157,
+          "max_drawdown": -0.01708928887643124,
+          "average_exposure": 0.6168874172185429,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0007041888116291505
+        }
+      },
+      "attribution": {
+        "market_participation_arithmetic": 0.1654535749973287,
+        "timing_covariance_arithmetic": -0.030428850932057147,
+        "fee_drag_arithmetic": 0.004000283455523501,
+        "net_arithmetic_sum": 0.13102444060974805,
+        "pearson_signal_forward_return": -0.08451181258226598,
+        "interpretation": "Descriptive arithmetic identity, not causal alpha or compounded profit shares."
+      }
+    },
+    {
+      "year": 2018,
+      "train_last_exit": "2017-12-29",
+      "test_first_entry": "2018-01-02",
+      "calibration": {
+        "risk_weight": 0.5314316168476638,
+        "exposure_weight": 0.633751146438398,
+        "risk_ratio_unclipped": 0.5314316168476638
+      },
+      "metrics": {
+        "supertrend": {
+          "observations": 250,
+          "total_return": -0.08110516467927575,
+          "cagr": -0.0817267417980827,
+          "annual_volatility": 0.09765546014384763,
+          "sharpe_zero_cash": -0.8237491674579883,
+          "max_drawdown": -0.13881087227561462,
+          "average_exposure": 0.556,
+          "entries": 5,
+          "arithmetic_fee_drag": 0.004972960271321547
+        },
+        "buy_hold": {
+          "observations": 250,
+          "total_return": -0.051500143742915006,
+          "cagr": -0.05190126403045392,
+          "annual_volatility": 0.1728807200573521,
+          "sharpe_zero_cash": -0.2217446916973091,
+          "max_drawdown": -0.19018738953292003,
+          "average_exposure": 1.0,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0010017996776935378
+        },
+        "hist_risk_matched": {
+          "observations": 250,
+          "total_return": -0.024327704159313956,
+          "cagr": -0.024519920072875068,
+          "annual_volatility": 0.09187265837477647,
+          "sharpe_zero_cash": -0.22433807408888978,
+          "max_drawdown": -0.10472033301377459,
+          "average_exposure": 0.5314316168476639,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0007684011362496452
+        },
+        "hist_exposure_matched": {
+          "observations": 250,
+          "total_return": -0.029818592610453165,
+          "cagr": -0.030053520421641777,
+          "annual_volatility": 0.10956181215083234,
+          "sharpe_zero_cash": -0.22377257453788027,
+          "max_drawdown": -0.12392453982545559,
+          "average_exposure": 0.6337511464383979,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0008549675907539448
+        }
+      },
+      "attribution": {
+        "market_participation_arithmetic": -0.020588309275091924,
+        "timing_covariance_arithmetic": -0.05424389314329016,
+        "fee_drag_arithmetic": 0.004972960271321547,
+        "net_arithmetic_sum": -0.07980516268970361,
+        "pearson_signal_forward_return": -0.040176972851853315,
+        "interpretation": "Descriptive arithmetic identity, not causal alpha or compounded profit shares."
+      }
+    },
+    {
+      "year": 2019,
+      "train_last_exit": "2018-12-31",
+      "test_first_entry": "2019-01-02",
+      "calibration": {
+        "risk_weight": 0.5337276705545068,
+        "exposure_weight": 0.628336172629188,
+        "risk_ratio_unclipped": 0.5337276705545068
+      },
+      "metrics": {
+        "supertrend": {
+          "observations": 251,
+          "total_return": 0.19172624692880968,
+          "cagr": 0.19255933567306505,
+          "annual_volatility": 0.08578796221051598,
+          "sharpe_zero_cash": 2.0962441908354053,
+          "max_drawdown": -0.05784183515008223,
+          "average_exposure": 0.7529880478087649,
+          "entries": 4,
+          "arithmetic_fee_drag": 0.003998376459951047
+        },
+        "buy_hold": {
+          "observations": 251,
+          "total_return": 0.3264207042567675,
+          "cagr": 0.3279143445098789,
+          "annual_volatility": 0.11428357075247966,
+          "sharpe_zero_cash": 2.5399144892879693,
+          "max_drawdown": -0.0658592259280848,
+          "average_exposure": 1.0,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0010005744179056864
+        },
+        "hist_risk_matched": {
+          "observations": 251,
+          "total_return": 0.16444601838639628,
+          "cagr": 0.16515253387752038,
+          "annual_volatility": 0.06099612244543758,
+          "sharpe_zero_cash": 2.5370584566467915,
+          "max_drawdown": -0.035573030387765936,
+          "average_exposure": 0.5337276705545068,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0007080091767982272
+        },
+        "hist_exposure_matched": {
+          "observations": 251,
+          "total_return": 0.1958769079211895,
+          "cagr": 0.19672947518559014,
+          "annual_volatility": 0.07180832389126585,
+          "sharpe_zero_cash": 2.5376382938651836,
+          "max_drawdown": -0.04177751769086846,
+          "average_exposure": 0.6283361726291881,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0007919474397454736
+        }
+      },
+      "attribution": {
+        "market_participation_arithmetic": 0.2184562935089686,
+        "timing_covariance_arithmetic": -0.03533902072251856,
+        "fee_drag_arithmetic": 0.003998376459951047,
+        "net_arithmetic_sum": 0.17911889632649902,
+        "pearson_signal_forward_return": -0.04543894147192161,
+        "interpretation": "Descriptive arithmetic identity, not causal alpha or compounded profit shares."
+      }
+    },
+    {
+      "year": 2020,
+      "train_last_exit": "2019-12-31",
+      "test_first_entry": "2020-01-02",
+      "calibration": {
+        "risk_weight": 0.5406446292964266,
+        "exposure_weight": 0.6364599894011659,
+        "risk_ratio_unclipped": 0.5406446292964266
+      },
+      "metrics": {
+        "supertrend": {
+          "observations": 252,
+          "total_return": 0.09594052691207233,
+          "cagr": 0.09594052691207233,
+          "annual_volatility": 0.16585656585769468,
+          "sharpe_zero_cash": 0.6357035739475102,
+          "max_drawdown": -0.14542216224285576,
+          "average_exposure": 0.6468253968253969,
+          "entries": 7,
+          "arithmetic_fee_drag": 0.007001159335966567
+        },
+        "buy_hold": {
+          "observations": 252,
+          "total_return": 0.16938943444742405,
+          "cagr": 0.16938943444742405,
+          "annual_volatility": 0.2946718179307395,
+          "sharpe_zero_cash": 0.6797988199556194,
+          "max_drawdown": -0.3204895949835296,
+          "average_exposure": 1.0,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.000995321724898579
+        },
+        "hist_risk_matched": {
+          "observations": 252,
+          "total_return": 0.09983809751929984,
+          "cagr": 0.09983809751929984,
+          "annual_volatility": 0.15931064236762363,
+          "sharpe_zero_cash": 0.6773094247124168,
+          "max_drawdown": -0.1847081684498053,
+          "average_exposure": 0.5406446292964266,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0009361255922580503
+        },
+        "hist_exposure_matched": {
+          "observations": 252,
+          "total_return": 0.11566130968666921,
+          "cagr": 0.11566130968666921,
+          "annual_volatility": 0.1875447768991369,
+          "sharpe_zero_cash": 0.6778275183795978,
+          "max_drawdown": -0.21457865744512483,
+          "average_exposure": 0.6364599894011659,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0010045801054595705
+        }
+      },
+      "attribution": {
+        "market_participation_arithmetic": 0.13021428079376177,
+        "timing_covariance_arithmetic": -0.017777509779398112,
+        "fee_drag_arithmetic": 0.007001159335966567,
+        "net_arithmetic_sum": 0.1054356116783971,
+        "pearson_signal_forward_return": -0.007967728411856008,
+        "interpretation": "Descriptive arithmetic identity, not causal alpha or compounded profit shares."
+      }
+    }
+  ],
+  "calibration": {
+    "risk_weight": 0.5441695038398645,
+    "exposure_weight": 0.6371989073752173,
+    "risk_ratio_unclipped": 0.5441695038398645
+  },
+  "hold": {
+    "first_signal": "2020-12-31",
+    "first_entry": "2021-01-04",
+    "last_exit": "2025-12-31",
+    "metrics": {
+      "supertrend": {
+        "observations": 1254,
+        "total_return": 0.42329868568412055,
+        "cagr": 0.07350953059368859,
+        "annual_volatility": 0.10313715265681905,
+        "sharpe_zero_cash": 0.739447476161598,
+        "max_drawdown": -0.16057340864577951,
+        "average_exposure": 0.6515151515151515,
+        "entries": 23,
+        "arithmetic_fee_drag": 0.023000443286590233
+      },
+      "buy_hold": {
+        "observations": 1254,
+        "total_return": 0.9593746819110194,
+        "cagr": 0.1447299265239339,
+        "annual_volatility": 0.17265143766528068,
+        "sharpe_zero_cash": 0.8693811575296047,
+        "max_drawdown": -0.262858037259306,
+        "average_exposure": 1.0,
+        "entries": 1,
+        "arithmetic_fee_drag": 0.0009899240133380838
+      },
+      "hist_risk_matched": {
+        "observations": 1254,
+        "total_return": 0.4670640099736403,
+        "cagr": 0.08006301350139156,
+        "annual_volatility": 0.09395123414861946,
+        "sharpe_zero_cash": 0.8668423738815781,
+        "max_drawdown": -0.1485725926612782,
+        "average_exposure": 0.5441695038398645,
+        "entries": 1,
+        "arithmetic_fee_drag": 0.0017274034745867568
+      },
+      "hist_exposure_matched": {
+        "observations": 1254,
+        "total_return": 0.5599670504466883,
+        "cagr": 0.09347254827877127,
+        "annual_volatility": 0.11001288046807602,
+        "sharpe_zero_cash": 0.8673606565591204,
+        "max_drawdown": -0.17267507935377124,
+        "average_exposure": 0.6371989073752173,
+        "entries": 1,
+        "arithmetic_fee_drag": 0.0017387389064982249
+      }
+    },
+    "attribution": {
+      "market_participation_arithmetic": 0.48727837825395803,
+      "timing_covariance_arithmetic": -0.08477122041520437,
+      "fee_drag_arithmetic": 0.023000443286590233,
+      "net_arithmetic_sum": 0.37950671455216345,
+      "pearson_signal_forward_return": -0.013050606447310164,
+      "interpretation": "Descriptive arithmetic identity, not causal alpha or compounded profit shares."
+    },
+    "predeclared_cost_sensitivity_bps": {
+      "0.0": {
+        "supertrend": {
+          "observations": 1254,
+          "total_return": 0.4564139236335476,
+          "cagr": 0.07848278669637176,
+          "annual_volatility": 0.10312554926910064,
+          "sharpe_zero_cash": 0.7843507884782532,
+          "max_drawdown": -0.1563657649951672,
+          "average_exposure": 0.6515151515151515,
+          "entries": 23,
+          "arithmetic_fee_drag": 0.0
+        },
+        "buy_hold": {
+          "observations": 1254,
+          "total_return": 0.9613350367703624,
+          "cagr": 0.14495999107950763,
+          "annual_volatility": 0.17263923329883613,
+          "sharpe_zero_cash": 0.8705949160744999,
+          "max_drawdown": -0.26285803725930534,
+          "average_exposure": 1.0,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0
+        },
+        "hist_risk_matched": {
+          "observations": 1254,
+          "total_return": 0.46960403732666167,
+          "cagr": 0.08043854055246658,
+          "annual_volatility": 0.09394500592752225,
+          "sharpe_zero_cash": 0.8705949160745013,
+          "max_drawdown": -0.1483327473497571,
+          "average_exposure": 0.5441695038398645,
+          "entries": 1,
+          "arithmetic_fee_drag": -5.733269756956167e-16
+        },
+        "hist_exposure_matched": {
+          "observations": 1254,
+          "total_return": 0.5626872869452013,
+          "cagr": 0.0938554609822968,
+          "annual_volatility": 0.11000553082811362,
+          "sharpe_zero_cash": 0.8705949160744975,
+          "max_drawdown": -0.17245778285408842,
+          "average_exposure": 0.6371989073752173,
+          "entries": 1,
+          "arithmetic_fee_drag": 1.3298872552101665e-15
+        }
+      },
+      "10.0": {
+        "supertrend": {
+          "observations": 1254,
+          "total_return": 0.39093639006116443,
+          "cagr": 0.06855920542074401,
+          "annual_volatility": 0.103170339272214,
+          "sharpe_zero_cash": 0.6944313444680069,
+          "max_drawdown": -0.16476006867249282,
+          "average_exposure": 0.6515151515151515,
+          "entries": 23,
+          "arithmetic_fee_drag": 0.04598939739363439
+        },
+        "buy_hold": {
+          "observations": 1254,
+          "total_return": 0.9574162854481376,
+          "cagr": 0.14449990808178992,
+          "annual_volatility": 0.17266419917560705,
+          "sharpe_zero_cash": 0.8681653391059627,
+          "max_drawdown": -0.2628580372593059,
+          "average_exposure": 1.0,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0019793583668836767
+        },
+        "hist_risk_matched": {
+          "observations": 1254,
+          "total_return": 0.46452830257129474,
+          "cagr": 0.07968760657620133,
+          "annual_volatility": 0.09395777286043842,
+          "sharpe_zero_cash": 0.8630876938235108,
+          "max_drawdown": -0.14881235527609016,
+          "average_exposure": 0.5441695038398645,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.003454705589089206
+        },
+        "hist_exposure_matched": {
+          "observations": 1254,
+          "total_return": 0.5572514699148443,
+          "cagr": 0.09308975843579992,
+          "annual_volatility": 0.11002059166281013,
+          "sharpe_zero_cash": 0.8641242674430277,
+          "max_drawdown": -0.1728923023830613,
+          "average_exposure": 0.6371989073752173,
+          "entries": 1,
+          "arithmetic_fee_drag": 0.0034773256022486683
+        }
+      }
+    }
+  }
+}
